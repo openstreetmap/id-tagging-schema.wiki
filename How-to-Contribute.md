@@ -2,7 +2,7 @@ The two central parts of the tagging schema are: The _presets_ which essentially
 
 A simple preset looks like this:
 
-```json
+```
 {
     // Display name for this feature type in American English
     "name": "Produce Stand",
@@ -52,7 +52,7 @@ A simple preset looks like this:
 
 And a field can be as simple as:
 
-```json
+```
 {
     // The label of the attribute field.
     "label": "Produce",
@@ -78,6 +78,5 @@ Regional presets use the [`locationSet`](https://github.com/ideditor/schema-buil
 
 When creating a regional variant of a preset or field, the newly introduced regions should be excluded from the global version of the respective preset or field, because otherwise both the generic/global and the regional versions of the presets would be offered for the same tag. The same is also the case for new regional fields, which need also to be included as an additional value in the list of `fields` (or `moreFields`) of all presets which are using this field.
 
-Regional presets and fields should make use of the possibility to cross-reference [strings](https://github.com/ideditor/schema-builder#stringscrossreference) (and to some extent [fields](https://github.com/ideditor/schema-builder#fieldsmorefields)) from the generic preset they are based on. That way, the regional presets don't introduce new 
-
+If possible, regional presets and fields should make use of the possibility to cross-reference [strings](https://github.com/ideditor/schema-builder#stringscrossreference) from the generic preset they are based on. That way, the regional presets don't needlessly introduce new text which need to be re-translated into all languages. Similarly, regional presets can use the possibility to cross-reference [fields](https://github.com/ideditor/schema-builder#fieldsmorefields) from their base preset to reduce duplication of information.
 
