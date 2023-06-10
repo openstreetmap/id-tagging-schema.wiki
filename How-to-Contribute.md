@@ -74,6 +74,19 @@ Most of the time it is easiest to start by copying a preset or field which is si
 
 ### Creating Regional Presets and Fields
 
+```
+{
+    "key": "expressway",
+    "type": "check",
+    "label": "Expressway",
+    "locationSet": {
+        "include": [
+            "US"
+        ]
+    }
+}
+```
+
 Regional presets use the [`locationSet`](https://github.com/ideditor/schema-builder#locationset-1) property to specify in which region a specific preset or field should be available. The possible values for the location options can be explored on the web page [ideditor.codes](https://ideditor.codes/). Regional presets and fields should use a suffix in their file name to distinguish them from regular presets/fields: e.g. a regional field for the `crossing:markings` tag for Bulgaria (country code `BG`) should be created as `crossing/markings-BG.json`.
 
 When creating a regional variant of a preset or field, the newly introduced regions should be excluded from the global version of the respective preset or field, because otherwise both the generic/global and the regional versions of the presets would be offered for the same tag. The same is also the case for new regional fields, which need also to be included as an additional value in the list of `fields` (or `moreFields`) of all presets which are using this field.
