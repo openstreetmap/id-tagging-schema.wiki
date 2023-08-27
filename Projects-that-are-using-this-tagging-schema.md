@@ -2,8 +2,8 @@ An (incomplete) list of projects using the `id-tagging-schema`.
 
 | Repository (Link) | Use data | Data consumption process |
 |---|---|---|
+| [Rapid](https://github.com/facebook/Rapid) | Show, list, search, edit all data | Fetch latest version from JSDelivr CDN |
 | [iD editor](https://github.com/openstreetmap/iD) | Show, list, search, edit all data | … |
-| [RapiD](https://github.com/facebookincubator/RapiD/) | Show, list, search, edit all data | … |
 | [GoMap!!](https://github.com/bryceco/GoMap) | Show, list, search, edit all data | Manual update before a release. [Docs](https://github.com/bryceco/GoMap#how-to-update-external-assets) |
 | [StreetComplete](https://github.com/streetcomplete/StreetComplete/) | Displaying object type under quest question, preset in shop overlay, some other minor functionality. | Updated as part of new release (like translations) via [osmfeatures](https://github.com/westnordost/osmfeatures/) |
 | [Every Door](https://github.com/Zverik/every_door) | Show, list, search, edit all data, display labels | Manual update with [this script](https://github.com/Zverik/every_door/blob/main/tools/json_to_sqlite.py) |
