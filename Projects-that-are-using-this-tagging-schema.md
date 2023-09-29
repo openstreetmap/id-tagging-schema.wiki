@@ -7,7 +7,7 @@ An (incomplete) list of projects using the `id-tagging-schema`.
 | [GoMap!!](https://github.com/bryceco/GoMap) | Show, list, search, edit all data | Manual update before a release | [`🔗`](https://github.com/bryceco/GoMap/blob/master/README.md#how-to-update-external-assets) |
 | [iD](https://github.com/openstreetmap/iD) | Show, list, search, edit all data | ... | [`🔗`](https://github.com/openstreetmap/iD/blob/develop/README.md#license) |
 | [MapComplete](https://github.com/pietervdvn/MapComplete) | Provide presets as modular components for layer creation | ... | N/A |
-| [MapRoulette](https://github.com/maproulette/maproulette3) | Optional restriction of presets for iD and RapId | Using [this script](https://github.com/maproulette/maproulette3/blob/develop/scripts/update_presets.js) | N/A
+| [MapRoulette](https://github.com/maproulette/maproulette3) | Optional restriction of presets for iD and Rapid | Using [this script](https://github.com/maproulette/maproulette3/blob/develop/scripts/update_presets.js) | N/A
 | [Name Suggestion Index](https://github.com/osmlab/name-suggestion-index) | Generate custom presets | Manual update with [this script](https://github.com/osmlab/name-suggestion-index/blob/main/scripts/dist_files.js) | N/A
 | [OsmAPP](https://github.com/zbycz/osmapp) | Search | ... | N/A
 | [Osm Go!](https://github.com/OsmTravel/OsmGo) | Show, list, search, edit POIs | ... | [`🔗`](https://github.com/OsmTravel/OsmGo/blob/master/CONTRIBUTING.md#id-presets) |
