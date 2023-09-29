@@ -1,13 +1,19 @@
 An (incomplete) list of projects using the `id-tagging-schema`.
 
-| Repository (Link) | Use data | Data consumption process |
-|---|---|---|
-| [Rapid](https://github.com/facebook/Rapid) | Show, list, search, edit all data | Fetch latest version from JSDelivr CDN |
-| [iD editor](https://github.com/openstreetmap/iD) | Show, list, search, edit all data | … |
-| [GoMap!!](https://github.com/bryceco/GoMap) | Show, list, search, edit all data | Manual update before a release. [Docs](https://github.com/bryceco/GoMap#how-to-update-external-assets) |
-| [StreetComplete](https://github.com/streetcomplete/StreetComplete/) | Displaying object type under quest question, preset in shop overlay, some other minor functionality. | Updated as part of new release (like translations) via [osmfeatures](https://github.com/westnordost/osmfeatures/) |
-| [Every Door](https://github.com/Zverik/every_door) | Show, list, search, edit all data, display labels | Manual update with [this script](https://github.com/Zverik/every_door/blob/main/tools/json_to_sqlite.py) |
-| [Osm Go!](https://github.com/OsmTravel/OsmGo) | Show, list, search, edit POIs | ? |
-| [MapComplete](https://github.com/pietervdvn/MapComplete) | Provide the presets to be reused in other layers | … [Docs](https://github.com/pietervdvn/MapComplete/blob/develop/Docs/Layers/id_presets.md) |
-| [overpass turbo](https://github.com/tyrasd/overpass-turbo) | Used in query wizard to resolve "free form" searches (e.g. _Hotel in Vienna_) into OSM tags | based on an ancient precursor of this tagging schema (needs upgrade) | 
-| … | … | … |
+| Repository (Link) | Use data | Data consumption process | Docs |
+|---|---|---|---|
+| [Every Door](https://github.com/Zverik/every_door) | Show, list, search, edit all data, display labels | Manual update with [this script](https://github.com/Zverik/every_door/blob/main/tools/json_to_sqlite.py) | [`🔗`](https://github.com/Zverik/every_door/blob/main/README.md#presets-and-translations) |
+| [GNOME Maps](https://github.com/GNOME/gnome-maps) | ... | Manual update before a release | [`🔗`](https://github.com/GNOME/gnome-maps/blob/main/scripts/README#L4) |
+| [GoMap!!](https://github.com/bryceco/GoMap) | Show, list, search, edit all data | Manual update before a release | [`🔗`](https://github.com/bryceco/GoMap/blob/master/README.md#how-to-update-external-assets) |
+| [iD](https://github.com/openstreetmap/iD) | Show, list, search, edit all data | ... | [`🔗`](https://github.com/openstreetmap/iD/blob/develop/README.md#license) |
+| [MapComplete](https://github.com/pietervdvn/MapComplete) | Provide presets as modular components for layer creation | ... | N/A |
+| [MapRoulette](https://github.com/maproulette/maproulette3) | Optional restriction of presets for iD and RapId | Using [this script](https://github.com/maproulette/maproulette3/blob/develop/scripts/update_presets.js) | N/A
+| [Name Suggestion Index](https://github.com/osmlab/name-suggestion-index) | Generate custom presets | Manual update with [this script](https://github.com/osmlab/name-suggestion-index/blob/main/scripts/dist_files.js) | N/A
+| [OsmAPP](https://github.com/zbycz/osmapp) | Search | ... | N/A
+| [Osm Go!](https://github.com/OsmTravel/OsmGo) | Show, list, search, edit POIs | ... | [`🔗`](https://github.com/OsmTravel/OsmGo/blob/master/CONTRIBUTING.md#id-presets) |
+| [OSM2Go](https://github.com/osm2go/osm2go) | Discardable tags | Using [this script](https://github.com/osm2go/osm2go/blob/master/data/discarded.py) | N/A
+| [Overpass Turbo](https://github.com/tyrasd/overpass-turbo) | Used in query wizard to resolve "free form" searches (e.g. "Hotel in Vienna") into OSM tags | Based on an ancient precursor of this tagging schema (needs upgrade) | N/A |
+| [Rapid](https://github.com/facebook/Rapid) | Show, list, search, edit all data | Fetch latest version from JSDelivr CDN | [`🔗`](https://github.com/facebook/Rapid/blob/main/API.md#presets) |
+| [StreetComplete](https://github.com/streetcomplete/StreetComplete) | Display object type under quest question, preset in shop overlay, some other minor functionality | Updated as part of new release (like translations) via [osmfeatures](https://github.com/westnordost/osmfeatures/) | [`🔗`](https://github.com/streetcomplete/StreetComplete/blob/master/CONTRIBUTING.md#dependencies) |
+| [Vespucci](https://github.com/MarcusWolschon/osmeditor4android) | For synonyms used for searching JOSM presets | ... | [`🔗`](https://github.com/MarcusWolschon/osmeditor4android/blob/master/README.md#related-projects) |
+| ... | ... | ... | ... |
