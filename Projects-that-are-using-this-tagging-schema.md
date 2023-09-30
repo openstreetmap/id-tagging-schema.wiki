@@ -10,6 +10,7 @@ An (incomplete) list of projects using the `id-tagging-schema`.
 | [MapComplete](https://github.com/pietervdvn/MapComplete) | Provide presets as modular components for layer creation | ... | N/A |
 | [MapRoulette](https://github.com/maproulette/maproulette3) | Optional restriction of presets for iD and Rapid | Using [this script](https://github.com/maproulette/maproulette3/blob/develop/scripts/update_presets.js) | N/A |
 | [Name Suggestion Index](https://github.com/osmlab/name-suggestion-index) | Generate custom presets | Manual update with [this script](https://github.com/osmlab/name-suggestion-index/blob/main/scripts/dist_files.js) | N/A |
+| [OpenPlaceFinder](https://github.com/mriekkinen/openplacefinder) | Search, display object type with icon in search results | Using [these scripts](https://github.com/mriekkinen/openplacefinder/tree/main/map-client/src/presets) | [`🔗`](https://github.com/mriekkinen/openplacefinder/blob/main/README.md#acknowledgements) |
 | [OsmAPP](https://github.com/zbycz/osmapp) | Search | ... | N/A |
 | [Osm Go!](https://github.com/OsmTravel/OsmGo) | Show, list, search, edit POIs | ... | [`🔗`](https://github.com/OsmTravel/OsmGo/blob/master/CONTRIBUTING.md#id-presets) |
 | [OSM2Go](https://github.com/osm2go/osm2go) | Discardable tags | Using [this script](https://github.com/osm2go/osm2go/blob/master/data/discarded.py) | N/A |
@@ -17,7 +18,7 @@ An (incomplete) list of projects using the `id-tagging-schema`.
 | [OWL Map](https://github.com/EdwardBetts/owl-map/blob/main/matcher/api.py) | Display object type with documentation link in matcher results | Using [this script](https://github.com/EdwardBetts/owl-map/blob/main/matcher/api.py) | N/A |
 | [POISM](https://github.com/iandees/poism-py) | ... | Using [this script](https://github.com/iandees/poism-py/blob/master/osm_presets.py) | N/A |
 | [Rapid](https://github.com/facebook/Rapid) | Show, list, search, edit all data | Fetch latest version from JSDelivr CDN | [`🔗`](https://github.com/facebook/Rapid/blob/main/API.md#presets) |
-| [StreetComplete](https://github.com/streetcomplete/StreetComplete) | Display object type under quest question, preset in shop overlay, some other minor functionality | Updated as part of new release via [osmfeatures](https://github.com/westnordost/osmfeatures) | [`🔗`](https://github.com/streetcomplete/StreetComplete/blob/master/CONTRIBUTING.md#dependencies) |
+| [StreetComplete](https://github.com/streetcomplete/StreetComplete) | Display object type under quest question, preset in shop overlay, some other minor functionality | Updated as part of new release via [osmfeatures](https://github.com/westnordost/osmfeatures) | [`🔗`](https://github.com/streetcomplete/StreetComplete/blob/master/CONTRIBUTING.md#id-presets) |
 | [Vespucci](https://github.com/MarcusWolschon/osmeditor4android) | For synonyms used for searching JOSM presets | ... | [`🔗`](https://github.com/MarcusWolschon/osmeditor4android/blob/master/README.md#related-projects) |
 | [_Untitled_](https://github.com/Georift/poi-editor) by [georift](https://www.openstreetmap.org/user/georift) | ... | Using [this script](https://github.com/Georift/poi-editor/blob/main/src/App.tsx#L131) | N/A |
 | ... | ... | ... | ... |
