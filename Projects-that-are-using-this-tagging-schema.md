@@ -8,7 +8,7 @@ An (incomplete) list of projects using the `id-tagging-schema`.
 | [GoMap!!](https://github.com/bryceco/GoMap) | Show, list, search, edit all data | Manual update before a release | [`🔗`](https://github.com/bryceco/GoMap/blob/master/README.md#how-to-update-external-assets) |
 | [iD](https://github.com/openstreetmap/iD) | Show, list, search, edit all data | ... | [`🔗`](https://github.com/openstreetmap/iD/blob/develop/README.md#license) |
 | [Luftlinie](https://github.com/westnordost/Luftlinie) | Search | Updated as part of new release via [osmfeatures](https://github.com/westnordost/osmfeatures) | N/A |
-| [MapComplete](https://github.com/pietervdvn/MapComplete) | Provide presets as modular components for layer creation | ... | N/A |
+| [MapComplete](https://github.com/pietervdvn/MapComplete) | Shop icons | ... | N/A |
 | [MapRoulette](https://github.com/maproulette/maproulette3) | Optional restriction of presets for iD and Rapid | Using [this script](https://github.com/maproulette/maproulette3/blob/develop/scripts/update_presets.js) | N/A |
 | [Name Suggestion Index](https://github.com/osmlab/name-suggestion-index) | Generate custom presets | Manual update with [this script](https://github.com/osmlab/name-suggestion-index/blob/main/scripts/dist_files.js) | N/A |
 | [OpenPlaceFinder](https://github.com/mriekkinen/openplacefinder) | Search, display object type with icon in search results | Using [these scripts](https://github.com/mriekkinen/openplacefinder/tree/main/map-client/src/presets) | [`🔗`](https://github.com/mriekkinen/openplacefinder/blob/main/README.md#acknowledgements) |
