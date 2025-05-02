@@ -22,4 +22,5 @@ An (incomplete) list of projects using the `id-tagging-schema`.
 | [StreetComplete](https://github.com/streetcomplete/StreetComplete) | Display object type under quest question, preset in shop overlay, some other minor functionality | Updated as part of new release via [osmfeatures](https://github.com/westnordost/osmfeatures) | [`🔗`](https://github.com/streetcomplete/StreetComplete/blob/master/CONTRIBUTING.md#id-presets) |
 | [Vespucci](https://github.com/MarcusWolschon/osmeditor4android) | For synonyms used for searching JOSM presets | ... | [`🔗`](https://github.com/MarcusWolschon/osmeditor4android/blob/master/README.md#related-projects) |
 | [_Untitled_](https://github.com/Georift/poi-editor) by [georift](https://www.openstreetmap.org/user/georift) | ... | Using [this script](https://github.com/Georift/poi-editor/blob/main/src/App.tsx#L131) | N/A |
-| ... | ... | ... | ... |
+| [Open Glide](https://github.com/openglide) | ... | ... | ... |
+| ... | ... | ... | [Docs](https://github.com/openglide/og-id-tagging-schema/tree/add-free-flight-presets) |
