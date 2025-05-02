@@ -5,13 +5,13 @@ Please add a Github User as Contact so we can ping those users for feedback or b
 | Repository (Link) | Use data | Data consumption process | Docs | Contact |
 |---|---|---|---|---|
 | [Cartes](https://github.com/laem/cartes) | Display labels | Using [this script](https://github.com/laem/cartes/blob/master/app/osmTagLabels.ts) | N/A | |
-| [Every Door](https://github.com/Zverik/every_door) | Show, list, search, edit all data, display labels | Manual update with [this script](https://github.com/Zverik/every_door/blob/main/tools/json_to_sqlite.py) | [`🔗`](https://github.com/Zverik/every_door/blob/main/README.md#presets-and-translations) | |
+| [Every Door](https://github.com/Zverik/every_door) | Show, list, search, edit all data, display labels | Manual update with [this script](https://github.com/Zverik/every_door/blob/main/tools/json_to_sqlite.py) | [`🔗`](https://github.com/Zverik/every_door/blob/main/README.md#presets-and-translations) | @Zverik |
 | [GNOME Maps](https://github.com/GNOME/gnome-maps) | ... | Manual update before a release | [`🔗`](https://github.com/GNOME/gnome-maps/blob/main/scripts/README#L4) | |
-| [GoMap!!](https://github.com/bryceco/GoMap) | Show, list, search, edit all data | Manual update before a release | [`🔗`](https://github.com/bryceco/GoMap/blob/master/README.md#how-to-update-external-assets) | |
+| [GoMap!!](https://github.com/bryceco/GoMap) | Show, list, search, edit all data | Manual update before a release | [`🔗`](https://github.com/bryceco/GoMap/blob/master/README.md#how-to-update-external-assets) | @bryceco |
 | [iD](https://github.com/openstreetmap/iD) | Show, list, search, edit all data | ... | [`🔗`](https://github.com/openstreetmap/iD/blob/develop/README.md#license) | |
 | [Luftlinie](https://github.com/westnordost/Luftlinie) | Search | Updated as part of new release via [osmfeatures](https://github.com/westnordost/osmfeatures) | N/A | |
-| [MapComplete](https://github.com/pietervdvn/MapComplete) | Shop icons | ... | N/A | |
-| [MapRoulette](https://github.com/maproulette/maproulette3) | Optional restriction of presets for iD and Rapid | Using [this script](https://github.com/maproulette/maproulette3/blob/develop/scripts/update_presets.js) | N/A | |
+| [MapComplete](https://github.com/pietervdvn/MapComplete) | Shop icons | ... | N/A | @pietervdvn |
+| [MapRoulette](https://github.com/maproulette/maproulette3) | Optional restriction of presets for iD and Rapid | Using [this script](https://github.com/maproulette/maproulette3/blob/develop/scripts/update_presets.js) | N/A | @mvexel |
 | [Name Suggestion Index](https://github.com/osmlab/name-suggestion-index) | Generate custom presets | Manual update with [this script](https://github.com/osmlab/name-suggestion-index/blob/main/scripts/dist_files.js) | N/A | |
 | [OpenPlaceFinder](https://github.com/mriekkinen/openplacefinder) | Search, display object type with icon in search results | Using [these scripts](https://github.com/mriekkinen/openplacefinder/tree/main/map-client/src/presets) | [`🔗`](https://github.com/mriekkinen/openplacefinder/blob/main/README.md#acknowledgements) | |
 | [OsmAPP](https://github.com/zbycz/osmapp) | Search | ... | N/A | |
@@ -20,9 +20,9 @@ Please add a Github User as Contact so we can ping those users for feedback or b
 | [Overpass Turbo](https://github.com/tyrasd/overpass-turbo) | Used in query wizard to resolve "free form" searches (e.g. "Hotel in Vienna") into OSM tags | Based on an ancient precursor of this tagging schema (needs upgrade) | N/A | |
 | [OWL Map](https://github.com/EdwardBetts/owl-map/blob/main/matcher/api.py) | Display object type with documentation link in matcher results | Using [this script](https://github.com/EdwardBetts/owl-map/blob/main/matcher/api.py) | N/A | |
 | [POISM](https://github.com/iandees/poism-py) | ... | Using [this script](https://github.com/iandees/poism-py/blob/master/osm_presets.py) | N/A | |
-| [Rapid](https://github.com/facebook/Rapid) | Show, list, search, edit all data | Fetch latest version from JSDelivr CDN | [`🔗`](https://github.com/facebook/Rapid/blob/main/API.md#presets) | |
-| [StreetComplete](https://github.com/streetcomplete/StreetComplete) | Display object type under quest question, preset in shop overlay, some other minor functionality | Updated as part of new release via [osmfeatures](https://github.com/westnordost/osmfeatures) | [`🔗`](https://github.com/streetcomplete/StreetComplete/blob/master/CONTRIBUTING.md#id-presets) | |
-| [Vespucci](https://github.com/MarcusWolschon/osmeditor4android) | For synonyms used for searching JOSM presets | ... | [`🔗`](https://github.com/MarcusWolschon/osmeditor4android/blob/master/README.md#related-projects) | |
+| [Rapid](https://github.com/facebook/Rapid) | Show, list, search, edit all data | Fetch latest version from JSDelivr CDN | [`🔗`](https://github.com/facebook/Rapid/blob/main/API.md#presets) | @Bonkles |
+| [StreetComplete](https://github.com/streetcomplete/StreetComplete) | Display object type under quest question, preset in shop overlay, some other minor functionality | Updated as part of new release via [osmfeatures](https://github.com/westnordost/osmfeatures) | [`🔗`](https://github.com/streetcomplete/StreetComplete/blob/master/CONTRIBUTING.md#id-presets) | @westnordost |
+| [Vespucci](https://github.com/MarcusWolschon/osmeditor4android) | For synonyms used for searching JOSM presets | ... | [`🔗`](https://github.com/MarcusWolschon/osmeditor4android/blob/master/README.md#related-projects) | @simonpoole |
 | [_Untitled_](https://github.com/Georift/poi-editor) by [georift](https://www.openstreetmap.org/user/georift) | ... | Using [this script](https://github.com/Georift/poi-editor/blob/main/src/App.tsx#L131) | N/A | |
 | [Open Glide](https://github.com/openglide) | ... | ... | [Docs](https://github.com/openglide/og-id-tagging-schema/tree/add-free-flight-presets) |
 | … | … | … | … |
