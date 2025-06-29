@@ -1,6 +1,7 @@
 An (incomplete) list of projects using the `id-tagging-schema`.
 
-Please add a Github User as Contact so we can ping those users for feedback or breaking changes.
+> [!TIP]
+> Please add a Github User as Contact so we can ping those users for feedback or breaking changes.
 
 | Repository (Link) | Use data | Data consumption process | Docs | Contact |
 |---|---|---|---|---|
