@@ -5,7 +5,7 @@ An (incomplete) list of projects using the `id-tagging-schema`.
 
 | Repository (Link) | Use data | Data consumption process | Docs | Contact |
 |---|---|---|---|---|
-| [Cartes](https://github.com/laem/cartes) | Display labels | Using [this script](https://github.com/laem/cartes/blob/master/app/osmTagLabels.ts) | N/A | |
+| [Cartes](https://codeberg.org/cartes/web) | Display labels | Using [this script](https://codeberg.org/cartes/web/src/branch/master/app/osmTagLabels.ts) | N/A | |
 | [Every Door](https://github.com/Zverik/every_door) | Show, list, search, edit all data, display labels | Manual update with [this script](https://github.com/Zverik/every_door/blob/main/tools/json_to_sqlite.py) | [`🔗`](https://github.com/Zverik/every_door/blob/main/README.md#presets-and-translations) | @Zverik |
 | [GNOME Maps](https://github.com/GNOME/gnome-maps) | ... | Manual update before a release | [`🔗`](https://github.com/GNOME/gnome-maps/blob/main/scripts/README#L4) | |
 | [GoMap!!](https://github.com/bryceco/GoMap) | Show, list, search, edit all data | Manual update before a release | [`🔗`](https://github.com/bryceco/GoMap/blob/master/README.md#how-to-update-external-assets) | @bryceco |
