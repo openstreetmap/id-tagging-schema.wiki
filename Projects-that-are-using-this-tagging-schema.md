@@ -8,7 +8,7 @@ An (incomplete) list of projects using the `id-tagging-schema`.
 | [Cartes](https://codeberg.org/cartes/web) | Display labels | Using [this script](https://codeberg.org/cartes/web/src/branch/master/app/osmTagLabels.ts) | N/A | |
 | [Every Door](https://github.com/Zverik/every_door) | Show, list, search, edit all data, display labels | Manual update with [this script](https://github.com/Zverik/every_door/blob/main/tools/json_to_sqlite.py) | [`🔗`](https://github.com/Zverik/every_door/blob/main/README.md#presets-and-translations) | @Zverik |
 | [GNOME Maps](https://github.com/GNOME/gnome-maps) | ... | Manual update before a release | [`🔗`](https://github.com/GNOME/gnome-maps/blob/main/scripts/README#L4) | |
-| [GoMap!!](https://github.com/bryceco/GoMap) | Show, list, search, edit all data | Manual update before a release | [`🔗`](https://github.com/bryceco/GoMap/blob/master/README.md#how-to-update-external-assets) | @bryceco |
+| [Go Map!!](https://github.com/bryceco/GoMap) | Show, list, search, edit all data | Manual update before a release | [`🔗`](https://github.com/bryceco/GoMap/blob/master/README.md#how-to-update-external-assets) | @bryceco |
 | [iD](https://github.com/openstreetmap/iD) | Show, list, search, edit all data | ... | [`🔗`](https://github.com/openstreetmap/iD/blob/develop/README.md#license) | |
 | [Luftlinie](https://github.com/westnordost/Luftlinie) | Search | Updated as part of new release via [osmfeatures](https://github.com/westnordost/osmfeatures) | N/A | |
 | [MapComplete](https://github.com/pietervdvn/MapComplete) | Shop icons | ... | N/A | @pietervdvn |
