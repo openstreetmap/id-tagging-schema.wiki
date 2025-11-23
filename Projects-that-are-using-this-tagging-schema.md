@@ -20,12 +20,13 @@ An (incomplete) list of projects using the `id-tagging-schema`.
 | [OSM2Go](https://github.com/osm2go/osm2go) | Discardable tags | Using [this script](https://github.com/osm2go/osm2go/blob/master/data/discarded.py) | N/A | |
 | [Overpass Turbo](https://github.com/tyrasd/overpass-turbo) | Used in query wizard to resolve "free form" searches (e.g. "Hotel in Vienna") into OSM tags | Based on an ancient precursor of this tagging schema (needs upgrade) | N/A | |
 | [OWL Map](https://github.com/EdwardBetts/owl-map/blob/main/matcher/api.py) | Display object type with documentation link in matcher results | Using [this script](https://github.com/EdwardBetts/owl-map/blob/main/matcher/api.py) | N/A | |
+| [Panoramax](https://gitlab.com/panoramax) | Sequence descriptions, photos, annotations | Using [this script](https://gitlab.com/panoramax/server/tagging-presets/-/blob/main/id2pnx.js) | [`🔗`](https://gitlab.com/panoramax/server/tagging-presets/-/blob/main/README.md) | |
 | [POISM](https://github.com/iandees/poism-py) | ... | Using [this script](https://github.com/iandees/poism-py/blob/master/osm_presets.py) | N/A | |
 | [Rapid](https://github.com/facebook/Rapid) | Show, list, search, edit all data | Fetch latest version from JSDelivr CDN | [`🔗`](https://github.com/facebook/Rapid/blob/main/API.md#presets) | @Bonkles |
 | [StreetComplete](https://github.com/streetcomplete/StreetComplete) | Display object type under quest question, preset in shop overlay, some other minor functionality | Updated as part of new release via [osmfeatures](https://github.com/westnordost/osmfeatures) | [`🔗`](https://github.com/streetcomplete/StreetComplete/blob/master/CONTRIBUTING.md#id-presets) | @westnordost |
 | [taginfo](https://github.com/taginfo/taginfo) | Get discardable and deprecated tags | automatic [git clone of the main branch](https://github.com/taginfo/taginfo/blob/5f1d0e20/sources/sw/parse-id-tagging-schema.rb#L37-L41)| [`🔗`](https://taginfo.openstreetmap.org/reports/discardable_tags) | [@joto](https://github.com/joto)
 | [Vespucci](https://github.com/MarcusWolschon/osmeditor4android) | For synonyms used for searching JOSM presets | ... | [`🔗`](https://github.com/MarcusWolschon/osmeditor4android/blob/master/README.md#related-projects) | @simonpoole |
 | [_Untitled_](https://github.com/Georift/poi-editor) by [georift](https://www.openstreetmap.org/user/georift) | ... | Using [this script](https://github.com/Georift/poi-editor/blob/main/src/App.tsx#L131) | N/A | |
-| [Open Glide](https://github.com/openglide) | ... | ... | [Docs](https://github.com/openglide/og-id-tagging-schema/tree/add-free-flight-presets) |
-| [kaligrafy/iD](https://github.com/kaligrafy/iD) | Fork of iD (V3 Prototype) | … | … |
-| … | … | … | … |
+| [Open Glide](https://github.com/openglide) | ... | ... | [`🔗`](https://github.com/openglide/og-id-tagging-schema/tree/add-free-flight-presets) | |
+| [kaligrafy/iD](https://github.com/kaligrafy/iD) | Fork of iD (V3 Prototype) | ... | ... | |
+| ... | ... | ... | ... | ... |
