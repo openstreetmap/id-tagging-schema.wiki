@@ -29,4 +29,5 @@ An (incomplete) list of projects using the `id-tagging-schema`.
 | [_Untitled_](https://github.com/Georift/poi-editor) by [georift](https://www.openstreetmap.org/user/georift) | ... | Using [this script](https://github.com/Georift/poi-editor/blob/main/src/App.tsx#L131) | N/A | |
 | [Open Glide](https://github.com/openglide) | ... | ... | [`🔗`](https://github.com/openglide/og-id-tagging-schema/tree/add-free-flight-presets) | |
 | [kaligrafy/iD](https://github.com/kaligrafy/iD) | Fork of iD (V3 Prototype) | ... | ... | |
+| [OpenHistoricalMap iD](https://github.com/OpenHistoricalMap/iD/) | Fork of iD | Same as iD, but with some overrides | | @1ec5
 | ... | ... | ... | ... | ... |
