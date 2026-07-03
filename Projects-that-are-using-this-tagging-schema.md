@@ -1,7 +1,13 @@
-An (incomplete) list of projects using the `id-tagging-schema`.
+A list of projects using the `id-tagging-schema`.
+
+#### Contributing
+
+You can add your project if it is not listed yet;<br/>
+click 'Edit' button in top right and follow the existing format.<br/>
+Projects are listed in mostly alphabetical order.
 
 > [!TIP]
-> Please add a Github User as Contact so we can ping those users for feedback or breaking changes.
+> Please add a Github User as Contact (`@example`) so we can ping those users for feedback or breaking changes.
 
 | Repository (Link) | Use data | Data consumption process | Docs | Contact |
 |---|---|---|---|---|
