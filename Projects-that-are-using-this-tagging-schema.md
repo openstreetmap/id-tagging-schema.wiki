@@ -37,6 +37,6 @@ Projects are listed in mostly alphabetical order.
 | [Vespucci](https://github.com/MarcusWolschon/osmeditor4android) | For synonyms used for searching JOSM presets | ... | [`🔗`](https://github.com/MarcusWolschon/osmeditor4android/blob/master/README.md#related-projects) | @simonpoole |
 | [_Untitled_](https://github.com/Georift/poi-editor) by [georift](https://www.openstreetmap.org/user/georift) | ... | Using [this script](https://github.com/Georift/poi-editor/blob/main/src/App.tsx#L131) | N/A | <br/>(note: last updated in 2022) |
 | [Open Glide](https://github.com/openglide) | ... | ... | [`🔗`](https://github.com/openglide/og-id-tagging-schema/tree/add-free-flight-presets) | |
-| [kaligrafy/iD](https://github.com/kaligrafy/iD) | Fork of iD (V3 Prototype) | ... | ... | @kaligrafy | 
+| [kaligrafy/iD](https://github.com/kaligrafy/iD) | Fork of iD (based on develop branch) | ... | ... | @kaligrafy | 
 | [OpenHistoricalMap iD](https://github.com/OpenHistoricalMap/iD/) | Fork of iD | Same as iD, but with some overrides | | @1ec5
 | ... | ... | ... | ... | ... |
