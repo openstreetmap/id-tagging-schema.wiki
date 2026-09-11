@@ -11,7 +11,7 @@ Projects are listed in mostly alphabetical order.
 
 | Repository (Link) | Use data | Data consumption process | Docs | Contact |
 |---|---|---|---|---|
-| [Cartes](https://codeberg.org/cartes/web) | Display labels | Using [this script](https://codeberg.org/cartes/web/src/branch/master/app/osmTagLabels.ts) | N/A | [?](https://codeberg.org/cartes/web/issues/2990) | @laem |
+| [Cartes](https://codeberg.org/cartes/web) | Display labels | Using [this script](https://codeberg.org/cartes/web/src/branch/master/app/osmTagLabels.ts) | N/A | @laem | 
 | [Every Door](https://github.com/Zverik/every_door) | Show, list, search, edit nodes and polygon tags, display labels<br/>Generate [custom presets](https://every-door.app/plugins/metadata/presets/#fields) (plugins) | Manual update with [this script](https://github.com/Zverik/every_door/blob/main/tools/json_to_sqlite.py) | [`🔗`](https://every-door.app/develop/presets/) | @Zverik |
 | [FairwayMapper](https://github.com/FairwayMapper/fairwaymapper) | Edit all data | N/A<br/><sub>not yet available</sub> | [`🔗`](https://community.openstreetmap.org/t/fairwaymapper-introducing-golfers-to-mapping/142814/51)<br/><sub>placeholder</sub> | [?](https://github.com/FairwayMapper/fairwaymapper/issues/10)
 | [GNOME Maps](https://gitlab.gnome.org/GNOME/gnome-maps) | Show POI information, edit basic POI data | Manual update before a release | [`🔗`](https://apps.gnome.org/Maps/) | [mlundblad](https://gitlab.gnome.org/mlundblad) at gitlab.gnome.org |
