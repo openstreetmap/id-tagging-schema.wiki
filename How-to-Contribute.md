@@ -64,7 +64,7 @@ And a field can be as simple as:
 }
 ```
 
-All available parameters and options are documented on the [schema-builder readme](https://github.com/ideditor/schema-builder#presets) page.
+All available parameters and options are documented on the [schema](https://github.com/openstreetmap/id-tagging-schema/blob/main/SCHEMA.md) page.
 
 ### Creating new Presets or Fields
 
