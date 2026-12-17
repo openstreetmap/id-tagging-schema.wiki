@@ -43,6 +43,7 @@ Projects are listed in mostly alphabetical order.
 | [XofY](https://watmildon.github.io/XofY) | Display tags on POIs, preset search | [fetched from npm via jsdelivr at build-time](https://github.com/watmildon/XofY/blob/229b1cadc41b1067e47825ff89f869263dbb6e12/scripts/build-presets.mjs#L38-L40) | [`🔗`](https://github.com/watmildon/XofY) | [@watmildon](https://github.com/watmildon) |
 | [_Untitled_](https://github.com/Georift/poi-editor) by [georift](https://www.openstreetmap.org/user/georift) | ... | Using [this script](https://github.com/Georift/poi-editor/blob/main/src/App.tsx#L131) | N/A | <br/>(note: last updated in 2022) |
 | [Open Glide](https://github.com/openglide) | ... | ... | [`🔗`](https://github.com/openglide/og-id-tagging-schema/tree/add-free-flight-presets) | |
-| [kaligrafy/iD](https://github.com/kaligrafy/iD) | Fork of iD (based on develop branch) | Some new features, and lots of specifics for Quebec | ... | [@kaligrafy](https://github.com/kaligrafy) | 
-| [OpenHistoricalMap iD](https://github.com/OpenHistoricalMap/iD/) | Fork of iD | Same as iD, but with some overrides | | [@1ec5](https://github.com/1ec5) |
+| [gangerang/iD](https://github.com/gangerang/id-plus) | Fork of iD | Has new features and lots of specifics for New South Wales | N/A | [@gangerang](https://github.com/gangerang)<br/><sub>([Alex Allchin](https://www.al3x.au/))<br/>Gangerang on OSM World Discord Oceania channel</sub> |
+| [kaligrafy/iD](https://github.com/kaligrafy/iD) | Fork of iD (based on develop branch) | Has new features and lots of specifics for Quebec | N/A | [@kaligrafy](https://github.com/kaligrafy) | 
+| [OpenHistoricalMap iD](https://github.com/OpenHistoricalMap/iD/) | Fork of iD | Same as iD, but with some overrides | N/A | [@1ec5](https://github.com/1ec5) |
 | ... | ... | ... | ... | ... |
